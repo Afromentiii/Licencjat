@@ -1,7 +1,7 @@
 <div style="text-align: justify;">
 
 # Implementacja algorytmu uczenia maszynowego w sterowaniu agentem w grze platformowej
-
+https://youtu.be/9V2LOML67rk
 ![Przykładowy Poziom](Data/przykladowy_poziom.png)
 
 Projekt ten jest implementacją gry platformowej 2D, w której agent (chomik) uczy się przechodzić kolejne poziomy przy wykorzystaniu połączenia algorytmu genetycznego z uczeniem maszynowym ze wzmocnieniem (**Reinforcement Learning**, **RL**). Kod został przygotowany w ramach pracy licencjackiej.
